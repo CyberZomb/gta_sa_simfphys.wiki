@@ -1,16 +1,16 @@
 # PROGRAMS:
-## - Gmod
-## - GTA SAN ANDREAS
+## Gmod
+## GTA SAN ANDREAS
 
-## - GTA_Img_viewer (Game Archive Viewer 5.0 ?)
+## GTA_Img_viewer (Game Archive Viewer 5.0 ?)
 
-## - Blender (models)
+## Blender (models)
 - one plugin from chinese cite
 - source tools (from valve developer wiki)
 - Crowbar
 
-## - GIMP (textures)
+## GIMP (textures)
 - VTFEdit
 
-## - wavosaur (sound)
-
+## wavosaur (sound)
+- ears?
