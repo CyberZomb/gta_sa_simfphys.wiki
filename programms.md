@@ -5,7 +5,7 @@
 ## GTA_Img_viewer (Game Archive Viewer 5.0 ?)
 
 ## Blender (models)
-- one plugin from chinese cite
+- Blender DFF IO
 - source tools (from valve developer wiki)
 - Crowbar
 
